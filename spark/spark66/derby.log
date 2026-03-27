@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Fri Dec 01 16:27:32 CST 2023:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.12.1.1 - (1704137): instance a816c00e-018c-247d-7b18-000017a6d070 
+on database directory D:\ideaIU_2021.2.3_64bit_Portable\project\spark66\metastore_db with class loader org.apache.spark.sql.hive.client.IsolatedClientLoader$$anon$1@6c8efde4 
+Loaded from file:/D:/maven/apache-maven-3.6.1/mvn_repo/org/apache/derby/derby/10.12.1.1/derby-10.12.1.1.jar
+java.vendor=Amazon.com Inc.
+java.runtime.version=1.8.0_382-b05
+user.dir=D:\ideaIU_2021.2.3_64bit_Portable\project\spark66
+os.name=Windows 10
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''

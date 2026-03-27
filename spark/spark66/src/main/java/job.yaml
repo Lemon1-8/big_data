@@ -1,0 +1,30 @@
+nodes:
+  - name: job1
+    type: command
+    config:
+      command: echo "开始"
+  - name: job2
+    type: command
+    dependsOn:
+      - job1
+    config:
+      command: echo "jbo2"
+  - name: job3
+    type: command
+    dependsOn:
+      - job2
+    config:
+      command: echo "jbo3"
+  - name: job4
+    type: command
+    dependsOn:
+      - job3
+    config:
+      command: echo "jbo4"
+
+  - name: endjob
+    type: command
+    dependsOn:
+      - job4
+    config:
+      command: echo "结束"
